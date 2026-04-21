@@ -13,6 +13,24 @@
 
 ---
 
+## 🎬 Demo
+![Medusa Demo](demo.gif)
+
+*Swarm intelligence with emergent behaviors*
+
+## Screenshots
+| Component | Preview |
+|-----------|---------|
+| Swarm Visualization | ![swarm](screenshots/swarm.png) |
+| Agent Interactions | ![agents](screenshots/agents.png) |
+| Emergence Monitor | ![emergence](screenshots/emergence.png) |
+
+## Visual Description
+Swarm visualization shows agents moving with stigmergic communication trails. Agent interactions display pheromone fields with intensity. Emergence monitor shows collective behavior emergence.
+
+---
+
+
 ## 📖 Table of Contents
 
 - [Overview](#overview)
